@@ -7,3 +7,6 @@ Source for APIs -
 1. https://covid19.mathdro.id/api/
 2. https://covid-193.p.rapidapi.com  
 
+# Developer's Guide - 
+- If you want to read the code please follow the instructions as mentioned below - 
+
