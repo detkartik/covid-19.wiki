@@ -8,5 +8,8 @@ Source for APIs -
 2. https://covid-193.p.rapidapi.com  
 
 # Developer's Guide - 
-- If you want to read the code please follow the instructions as mentioned below - 
+- Navigate to folder name [covid](https://github.com/detkartik/covid-19/tree/master/covid19_tracker/covid) and refer the following files -
+1. urls.py
+2. views.py
+3. templates/index.html
 
